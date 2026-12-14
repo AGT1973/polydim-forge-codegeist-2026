@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "project": "polydim-stiefel-gate",
+  "hackathon": "Codegeist 2026 (Atlassian Forge)",
+  "license": "Apache-2.0",
+  "upstream_repositories": [
+    "https://github.com/AGT1973/polydim-suite",
+    "https://github.com/AGT1973/mathesis-language"
+  ],
+  "atlassian_modules": [
+    "jira:issuePanel",
+    "macro",
+    "rovo:agent",
+    "action",
+    "function"
+  ],
+  "verification_summary": {
+    "node_unit_and_redteam_suite": {
+      "command": "node --test test/stiefel_gate.test.js",
+      "total_tests": 20,
+      "passed": 20,
+      "failed": 0,
+      "exit_code": 0,
+      "log_file": "logs/node_redteam_test.log"
+    },
+    "cross_silicon_parity": {
+      "node_version": "v24.16.0",
+      "python_version": "3.15.0",
+      "numpy_version": "2.5.4",
+      "all_verdicts_match": true,
+      "max_delta_defect": 1.5543122344752192e-15,
+      "parity_threshold": 1e-14,
+      "parity_passed": true,
+      "log_file": "logs/cross_silicon_parity.log",
+      "json_file": "logs/cross_silicon_parity.json",
+      "csv_file": "logs/cross_silicon_parity.csv"
+    }
+  },
+  "multidisciplinary_keywords": [
+    "Stiefel manifold",
+    "Grassmannian quotient",
+    "Order-4 polar retraction",
+    "Neumaier compensated summation",
+    "Atlassian Forge",
+    "Atlassian Rovo",
+    "Formal verification",
+    "AI safety admissibility gate",
+    "High-dimensional vector computing",
+    "Robotics SE(3) & sensor fusion",
+    "Satellite remote sensing embeddings",
+    "Medical imaging manifold alignment",
+    "Bioinformatics orthonormal representations",
+    "Quantum gate calibration baselines"
+  ],
+  "file_inventory": {
+    ".gitignore": {
+      "bytes": 64,
+      "sha256": "e18c509b8831852370a8dd22fe9d1805edea243f2e3bdb095319a1c5daf6ce5f"
+    },
+    "AI_BENCHMARK_AND_LOGS.md": {
+      "bytes": 5426,
+      "sha256": "3dff97ebee492bb4e108874a7e947b23bdbf7e6aacf0373331ab905091c0473c"
+    },
+    "assets/01_architecture_polydim_forge.png": {
+      "bytes": 274964,
+      "sha256": "c88168952ced0a3c80e251851b7fadab375afffc2e428b961d11974ec51f9738"
+    },
+    "assets/02_three_gates_visual_flow.png": {
+      "bytes": 239001,
+      "sha256": "213d21991d0d62c00601183d327a55d4ac758602bc0a8313b134b446973defef"
+    },
+    "assets/03_silicon_benchmark_parity.png": {
+      "bytes": 223228,
+      "sha256": "e07188de542a7e5b65a92b0e46c3ee611892debd9505843d9ae2372c8e8e4732"
+    },
+    "assets/04_ui_preview_jira_confluence_rovo.png": {
+      "bytes": 193355,
+      "sha256": "a3a11068ed3e514b1d2a71ef0ea4bbca8ca70d01ccb763693dd005149fbe78c1"
+    },
+    "LICENSE": {
+      "bytes": 3799,
+      "sha256": "d521c61107338445b632630cc55cc10c09a101ad408268d014f724122111e7c9"
+    },
+    "logs/cross_silicon_parity.csv": {
+      "bytes": 858,
+      "sha256": "b1cc8f41675b5db64bea27b3ea21bd0ec8197f7fb8afb24b26ec80c0381274a2"
+    },
+    "logs/cross_silicon_parity.json": {
+      "bytes": 2809,
+      "sha256": "5968df5dd62ec60795d455b72f15f968c2b6920a3719fa1974734d36ea9166b1"
+    },
+    "logs/cross_silicon_parity.log": {
+      "bytes": 1169,
+      "sha256": "c095becce8b7106ce9e513c3104a1f17c8fb59e9d59c3aa18bec497f9618fe48"
+    },
+    "logs/forge_manifest_validation.log": {
+      "bytes": 152,
+      "sha256": "91c596bff0226d5bfc6ecf193c90c3b482f0e4704cbf63de0169e4ed71fbfb0b"
+    },
+    "logs/node_redteam_test.log": {
+      "bytes": 1743,
+      "sha256": "bc91292928ad4be8fd5a5f58319667fef4526d30f8a3c39cec4ae0951709dc7c"
+    },
+    "manifest.yml": {
+      "bytes": 3525,
+      "sha256": "e89aded7f22a035aaaa255a9cf7d9016374a633af7c0833ed96fed41ac70d4d8"
+    },
+    "package-lock.json": {
+      "bytes": 308260,
+      "sha256": "f0cdf1515f9cbf81f13db6c1388d6ec854ad547635a4fd6b68c21a6361d3dc5e"
+    },
+    "package.json": {
+      "bytes": 596,
+      "sha256": "aaaed21a9fe5d483ba332e77f3e0d2ae17eb83ad3dc9c78dda88ea4feaa96193"
+    },
+    "README.md": {
+      "bytes": 6479,
+      "sha256": "29594366c185f2d30764666cea4e271bb95290b0747e152ba0dcc8672e6560fa"
+    },
+    "src/core/admissibility_gate.js": {
+      "bytes": 15802,
+      "sha256": "22f532b1befb87045bf705b305a3fdcc9329e5be9d827e0f4479dde832dc0961"
+    },
+    "src/core/mth_parser.js": {
+      "bytes": 12768,
+      "sha256": "f8420dba7e7336bd3da83da58caef43a2c6eb67bfddfb6ff8fb6db420a5c508e"
+    },
+    "src/core/stiefel_engine.js": {
+      "bytes": 13585,
+      "sha256": "6ec7ba2600141ff42dfa2108a1ef5226c2559de535807a60a9ee4351c2a60cb4"
+    },
+    "src/frontend/index.jsx": {
+      "bytes": 10024,
+      "sha256": "7c25c2b02e29413339a255af6fd0eb03338d8d3ef03256c927f9614345855041"
+    },
+    "src/resolvers/index.js": {
+      "bytes": 6477,
+      "sha256": "d2a83ee0adee0318b469da5f8c54f37beb3f631679d273794106529e5cb7dfa6"
+    },
+    "test/stiefel_gate.test.js": {
+      "bytes": 8539,
+      "sha256": "e36f6be6bbf9006b4e36b2b83e15c5aea7f9d0ecd99863fba1ea46442fc3ab88"
+    }
+  }
+}

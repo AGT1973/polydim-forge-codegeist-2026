@@ -1,0 +1,18 @@
+{
+  "name": "polydim-stiefel-gate",
+  "version": "1.0.0",
+  "description": "Serverless Atlassian Forge 3-Level PMTP Admissibility Gate, Mathesis (.mth) strict validator, and Stiefel St(k,D) / Grassmann Gr(k,D) verification suite for Jira, Confluence, and Rovo.",
+  "main": "src/resolvers/index.js",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test test/stiefel_gate.test.js",
+    "lint": "forge lint"
+  },
+  "dependencies": {
+    "@forge/api": "^6.0.0",
+    "@forge/bridge": "^5.0.0",
+    "@forge/react": "^11.0.0",
+    "@forge/resolver": "^1.7.0",
+    "react": "^18.3.1"
+  }
+}

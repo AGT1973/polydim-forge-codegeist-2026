@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "errors": [],
+  "modules": [
+    "jira:issuePanel",
+    "macro",
+    "rovo:agent",
+    "action",
+    "function"
+  ]
+}

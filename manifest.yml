@@ -1,0 +1,98 @@
+app:
+  id: ari:cloud:ecosystem::app/00000000-0000-0000-0000-000000000000
+  runtime:
+    name: nodejs22.x
+
+modules:
+  jira:issuePanel:
+    - key: polydim-stiefel-issue-panel
+      title: POLYDIM Stiefel Gate
+      icon: https://raw.githubusercontent.com/AGT1973/polydim-suite/main/assets/polydim_icon.png
+      render: native
+      resource: main-ui
+      resolver:
+        function: gate-resolver
+
+  macro:
+    - key: polydim-stiefel-confluence-macro
+      title: POLYDIM Stiefel Gate
+      description: Verifies Mathesis (.mth) kernels and Stiefel St(k,D) / Grassmann Gr(k,D) invariants inside Confluence pages.
+      render: native
+      resource: main-ui
+      resolver:
+        function: gate-resolver
+      categories:
+        - development
+
+  rovo:agent:
+    - key: polydim-stiefel-rovo-agent
+      name: POLYDIM Stiefel Auditor
+      description: Deterministic 3-Level PMTP Admissibility Gate auditor for Jira issues, Confluence specs, and Stiefel manifold tensors.
+      prompt: >
+        You are the POLYDIM Stiefel Auditor. When asked to verify an AI engineering spec,
+        Mathesis (.mth) kernel, or tensor matrix in Jira or Confluence, call the appropriate
+        verification action. Report exact Gate 1 (Compilability/Finiteness), Gate 2 (Stiefel
+        defect ||X^T X - I_k||_inf <= 1e-12), and Gate 3 (basis_fixed vs grassmann_quotient
+        alignment) verdicts with their SHA-256 provenance receipt. Never fabricate metrics.
+      conversationStarters:
+        - Audit the current Jira issue for Stiefel and Mathesis (.mth) admissibility.
+        - Verify a Stiefel matrix or Mathesis kernel in grassmann_quotient mode.
+        - Explain why an adversarial payload was rejected by Gate 1, Gate 2, or Gate 3.
+      actions:
+        - audit-jira-issue-action
+        - verify-stiefel-payload-action
+
+  action:
+    - key: audit-jira-issue-action
+      name: Audit Jira Issue with POLYDIM Stiefel Gate
+      function: rovo-audit-issue
+      title: Audit Jira Issue with POLYDIM Stiefel Gate
+      description: Reads the active Jira issue description and runs the 3-Level PMTP Admissibility Gate.
+      actionVerb: GET
+      inputs:
+        issueKey:
+          title: Jira Issue Key
+          type: string
+          required: true
+          description: Jira issue key such as PROJ-12
+        mode:
+          title: Gate 3 Mode
+          type: string
+          required: false
+          description: Either basis_fixed or grassmann_quotient
+    - key: verify-stiefel-payload-action
+      name: Verify Mathesis or Tensor Payload
+      function: rovo-verify-payload
+      title: Verify Mathesis or Tensor Payload
+      description: Runs Gate 1, Gate 2, and Gate 3 verification on raw .mth or JSON tensor text.
+      actionVerb: GET
+      inputs:
+        payload:
+          title: Payload Text
+          type: string
+          required: true
+          description: Raw Mathesis (.mth) program or strict JSON matrix payload
+        mode:
+          title: Gate 3 Mode
+          type: string
+          required: false
+          description: Either basis_fixed or grassmann_quotient
+
+  function:
+    - key: gate-resolver
+      handler: resolvers/index.handler
+    - key: rovo-audit-issue
+      handler: resolvers/index.rovoAuditIssue
+    - key: rovo-verify-payload
+      handler: resolvers/index.rovoVerifyPayload
+
+resources:
+  - key: main-ui
+    path: src/frontend/index.jsx
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:confluence-content.all
+    - read:confluence-space.summary
