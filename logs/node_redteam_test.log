@@ -1,23 +1,23 @@
-✔ Neumaier compensated sum eliminates catastrophic cancellation (3.7359ms)
-✔ Order-4 Polar Retraction restores St(8, 256) to <= 1e-15 defect (35.4543ms)
-✔ PASS: Valid Mathesis (.mth) kernel passes all 3 gates (14.2808ms)
-✔ PASS: Large St(4, 1024) matrix passes with machine-epsilon defect (9.4297ms)
-✔ RT-01 [Gate 1]: Rejects duplicate JSON keys (silent overwrite prevention) (2.8996ms)
-✔ RT-02 [Gate 1]: Rejects NaN literal in JSON payload (0.8784ms)
-✔ RT-03 [Gate 1]: Rejects Infinity literal in JSON payload (0.821ms)
-✔ RT-04 [Gate 1]: Rejects boolean true/false disguised inside numeric tensor (1.0212ms)
-✔ RT-05 [Gate 1]: Rejects null disguised inside numeric tensor (1.0938ms)
-✔ RT-06 [Gate 1]: Rejects unsafe integer > 2^53 - 1 (9007199254740993) (1.1323ms)
-✔ RT-07 [Gate 1]: Rejects ragged matrix dimensions (1.1727ms)
-✔ RT-08 [Gate 1]: Rejects JSON nesting depth > 16 (1.4478ms)
-✔ RT-09 [Gate 1]: Rejects payload exceeding 256 KB DoS cap (4.4895ms)
-✔ RT-10 [Gate 1]: Rejects .mth kernel missing HALT_EQUILIBRIUM (0.9549ms)
-✔ RT-11 [Gate 1]: Rejects unknown/hallucinated .mth opcode (1.0225ms)
-✔ RT-12 [Gate 2]: Rejects non-orthonormal drifted matrix & provides Polar Order-4 repair preview (5.3959ms)
-✔ RT-13 [Gate 2]: Rejects rank-deficient duplicate columns & subnormal zero vector (1.1082ms)
-✔ RT-14 [Gate 3]: Non-tautological O(k) gauge separation (basis_fixed REJECT vs grassmann_quotient PASS) (1.7178ms)
-✔ Canonical gauge-fix removes antipodal sign flip (+u vs -u) (0.5856ms)
-✔ Demo presets + Jira ADF receipt formatter work cleanly (1.8529ms)
+✔ Neumaier compensated sum eliminates catastrophic cancellation (3.945ms)
+✔ Order-4 Polar Retraction restores St(8, 256) to <= 1e-15 defect (17.0631ms)
+✔ PASS: Valid Mathesis (.mth) kernel passes all 3 gates (11.8801ms)
+✔ PASS: Large St(4, 1024) matrix passes with machine-epsilon defect (18.7194ms)
+✔ RT-01 [Gate 1]: Rejects duplicate JSON keys (silent overwrite prevention) (3.0626ms)
+✔ RT-02 [Gate 1]: Rejects NaN literal in JSON payload (1.11ms)
+✔ RT-03 [Gate 1]: Rejects Infinity literal in JSON payload (0.9556ms)
+✔ RT-04 [Gate 1]: Rejects boolean true/false disguised inside numeric tensor (1.7311ms)
+✔ RT-05 [Gate 1]: Rejects null disguised inside numeric tensor (1.0739ms)
+✔ RT-06 [Gate 1]: Rejects unsafe integer > 2^53 - 1 (9007199254740993) (1.0298ms)
+✔ RT-07 [Gate 1]: Rejects ragged matrix dimensions (0.9087ms)
+✔ RT-08 [Gate 1]: Rejects JSON nesting depth > 16 (1.4232ms)
+✔ RT-09 [Gate 1]: Rejects payload exceeding 256 KB DoS cap (3.8204ms)
+✔ RT-10 [Gate 1]: Rejects .mth kernel missing HALT_EQUILIBRIUM (0.8805ms)
+✔ RT-11 [Gate 1]: Rejects unknown/hallucinated .mth opcode (0.8834ms)
+✔ RT-12 [Gate 2]: Rejects non-orthonormal drifted matrix & provides Polar Order-4 repair preview (4.3166ms)
+✔ RT-13 [Gate 2]: Rejects rank-deficient duplicate columns & subnormal zero vector (1.0936ms)
+✔ RT-14 [Gate 3]: Non-tautological O(k) gauge separation (basis_fixed REJECT vs grassmann_quotient PASS) (1.2929ms)
+✔ Canonical gauge-fix removes antipodal sign flip (+u vs -u) (0.6267ms)
+✔ Demo presets + Jira ADF receipt formatter work cleanly (1.9682ms)
 ℹ tests 20
 ℹ suites 0
 ℹ pass 20
@@ -25,4 +25,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 397.3769
+ℹ duration_ms 399.39

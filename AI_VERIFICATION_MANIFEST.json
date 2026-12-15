@@ -28,7 +28,7 @@
       "python_version": "3.15.0",
       "numpy_version": "2.5.4",
       "all_verdicts_match": true,
-      "max_delta_defect": 1.5543122344752192e-15,
+      "max_delta_defect": 4.1489717930207185e-15,
       "parity_threshold": 1e-14,
       "parity_passed": true,
       "log_file": "logs/cross_silicon_parity.log",
@@ -82,28 +82,28 @@
       "sha256": "d521c61107338445b632630cc55cc10c09a101ad408268d014f724122111e7c9"
     },
     "logs/cross_silicon_parity.csv": {
-      "bytes": 858,
-      "sha256": "b1cc8f41675b5db64bea27b3ea21bd0ec8197f7fb8afb24b26ec80c0381274a2"
+      "bytes": 855,
+      "sha256": "73f82c207434b1b122edf41f054ecaa48f4f3b065c3ee9dfa49c6c789a35c5bc"
     },
     "logs/cross_silicon_parity.json": {
-      "bytes": 2809,
-      "sha256": "5968df5dd62ec60795d455b72f15f968c2b6920a3719fa1974734d36ea9166b1"
+      "bytes": 2806,
+      "sha256": "98b3fa9490081a4b7853251591c0fe3f6c34bd99fc7c5f13bf5662a3219582a6"
     },
     "logs/cross_silicon_parity.log": {
       "bytes": 1169,
-      "sha256": "c095becce8b7106ce9e513c3104a1f17c8fb59e9d59c3aa18bec497f9618fe48"
+      "sha256": "f1abd50fe5eaf4a1a9d293c9baed0c03794175adc73f92210c26fca12eb9a628"
     },
     "logs/forge_manifest_validation.log": {
       "bytes": 152,
       "sha256": "91c596bff0226d5bfc6ecf193c90c3b482f0e4704cbf63de0169e4ed71fbfb0b"
     },
     "logs/node_redteam_test.log": {
-      "bytes": 1743,
-      "sha256": "bc91292928ad4be8fd5a5f58319667fef4526d30f8a3c39cec4ae0951709dc7c"
+      "bytes": 1740,
+      "sha256": "337b7cdcd8e6ff17b7f2a6048287e736afd023599059121cee59aaf987a92a66"
     },
     "manifest.yml": {
-      "bytes": 3525,
-      "sha256": "e89aded7f22a035aaaa255a9cf7d9016374a633af7c0833ed96fed41ac70d4d8"
+      "bytes": 3612,
+      "sha256": "2b971c16997d0dbaa841b0f3b620c108fe372fdd11347a143e277232f21e6364"
     },
     "package-lock.json": {
       "bytes": 308260,

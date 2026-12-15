@@ -3,10 +3,10 @@ CPU: AMD64 Family 21 Model 19 Stepping 1, AuthenticAMD | OS: Windows 11
 Node.js: v24.16.0 | Python: 3.15.0 | NumPy: 2.5.4
 Repeats per configuration: 5
 ------------------------------------------------------------------------------------------------
-St(4,  16) | JS_defect=2.220e-16 | PY_defect=6.661e-16 | |delta|=4.441e-16 | JS=  1.78ms | PY=  0.55ms | iters=2 | match=True
-St(8,  64) | JS_defect=2.220e-16 | PY_defect=1.776e-15 | |delta|=1.554e-15 | JS=  2.28ms | PY=  0.90ms | iters=3 | match=True
-St(8, 256) | JS_defect=3.331e-16 | PY_defect=1.443e-15 | |delta|=1.110e-15 | JS=  3.12ms | PY=  0.44ms | iters=3 | match=True
-St(8,1024) | JS_defect=2.220e-16 | PY_defect=1.332e-15 | |delta|=1.110e-15 | JS=  9.45ms | PY=  0.88ms | iters=0 | match=True
-St(8,4096) | JS_defect=2.220e-16 | PY_defect=1.332e-15 | |delta|=1.110e-15 | JS= 43.18ms | PY=  3.04ms | iters=0 | match=True
+St(4,  16) | JS_defect=2.220e-16 | PY_defect=1.237e-15 | |delta|=1.015e-15 | JS=  1.84ms | PY=  0.30ms | iters=2 | match=True
+St(8,  64) | JS_defect=2.220e-16 | PY_defect=4.371e-15 | |delta|=4.149e-15 | JS=  1.95ms | PY=  0.37ms | iters=3 | match=True
+St(8, 256) | JS_defect=3.331e-16 | PY_defect=3.438e-15 | |delta|=3.105e-15 | JS=  3.18ms | PY=  0.47ms | iters=3 | match=True
+St(8,1024) | JS_defect=2.220e-16 | PY_defect=4.109e-15 | |delta|=3.887e-15 | JS= 10.66ms | PY=  1.42ms | iters=0 | match=True
+St(8,4096) | JS_defect=2.220e-16 | PY_defect=2.922e-15 | |delta|=2.699e-15 | JS= 38.48ms | PY=  3.26ms | iters=0 | match=True
 ------------------------------------------------------------------------------------------------
-SUMMARY: all_verdicts_match=True | max_delta_defect=1.554e-15 <= 1e-14 | PASS=True
+SUMMARY: all_verdicts_match=True | max_delta_defect=4.149e-15 <= 1e-14 | PASS=True
